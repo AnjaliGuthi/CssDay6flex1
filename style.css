@@ -1,0 +1,40 @@
+.container{
+    /* border: 2px solid red; */
+    display:flex;
+    justify-content: space-between;
+    background-color: black;
+    position:fixed;
+    width: 100%;;
+    top:0px;
+     
+}
+.child-1{
+    /* border:2px solid green; */
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 40px;
+    padding: 20px;
+}
+.child-2{
+    /* border: 2px solid yellow; */
+    /* width:100px; */
+    color: antiquewhite;
+    padding: 20px;
+   
+}
+
+
+.subchild-1,.subchild-2,.subchild-3,.subchild-4,.subchild-5{
+    color:white
+}
+
+.home{
+    /* border: 2px solid blue; */
+  
+}
+img{
+    width:100%;
+}
+.main{
+    /* border: 2px solid orange; */
+}
